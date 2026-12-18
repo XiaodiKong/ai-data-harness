@@ -9,6 +9,8 @@ sources:
     url: https://docs.databricks.com/aws/en/agents/mcp-tools/unity-ontology
     related_urls:
       - https://docs.databricks.com/aws/en/release-notes/product/2026/december
+      - https://docs.databricks.com/aws/en/unity-ontology/
+    evidence_notes: "External-source snippets are account-wide; source ACLs are not inherited. Snippets do not support CMK."
     first_seen: "2026-12-19"
     last_seen: "2026-12-19"
     report: weekly/2026/2026-12-19.md
@@ -32,8 +34,15 @@ sources:
     published_at: "2026-12-01"
     url: https://arxiv.org/abs/2612.00941
     related_urls:
+      - https://arxiv.org/html/2612.00941v1
       - https://github.com/YIWEI-CHEN/lineage-lm
-    repository_verified: false
+    repository_verified: true
+    repository_verification_scope: "Public repository page and README only; no implementation reproduction"
+    model_checkpoint_released: false
+    evaluation_split: development
+    development_pipelines: 7
+    development_target_columns: 195
+    independent_test_reported: false
     first_seen: "2026-12-19"
     last_seen: "2026-12-19"
     report: weekly/2026/2026-12-19.md
@@ -42,6 +51,11 @@ sources:
     change: MCP Skills GA and opt-in MCP events beta
     version: "v2.1.353; v2.1.349"
     published_at: "2026-12-18"
+    published_at_timezone: UTC
+    published_at_utc: "2026-12-18T20:34:55Z"
+    published_at_beijing: "2026-12-19T04:34:55+08:00"
+    related_release_published_at_utc: "2026-12-16T18:15:07Z"
+    related_release_published_at_beijing: "2026-12-17T02:15:07+08:00"
     url: https://github.com/anthropics/claude-code/releases/tag/v2.1.353
     related_urls:
       - https://github.com/anthropics/claude-code/releases/tag/v2.1.349
