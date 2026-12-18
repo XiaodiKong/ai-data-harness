@@ -1,0 +1,63 @@
+schema_version: 1
+updated_at: "2026-12-19"
+sources:
+  - id: databricks-unity-ontology-mcp
+    project: Databricks Unity Ontology
+    change: MCP retrieval and draft contribution; Ontology Manager GA
+    version: "2026-12-17"
+    published_at: "2026-12-17"
+    url: https://docs.databricks.com/aws/en/agents/mcp-tools/unity-ontology
+    related_urls:
+      - https://docs.databricks.com/aws/en/release-notes/product/2026/december
+    first_seen: "2026-12-19"
+    last_seen: "2026-12-19"
+    report: weekly/2026/2026-12-19.md
+  - id: temporal-microsoft-agent-framework
+    project: Temporal Microsoft Agent Framework integration
+    change: Python and .NET public preview
+    version: "public-preview-2026-12-16"
+    published_at: "2026-12-16"
+    url: https://temporal.io/blog/azure-publicpreview
+    related_urls:
+      - https://docs.temporal.io/develop/python/integrations/microsoft-agent-framework
+      - https://docs.temporal.io/develop/dotnet/integrations/microsoft-agent-framework
+      - https://temporal.io/blog/the-durable-execution-behind-always-on-agents
+    first_seen: "2026-12-19"
+    last_seen: "2026-12-19"
+    report: weekly/2026/2026-12-19.md
+  - id: arxiv-2612-00941
+    project: Lineage-LM
+    change: target-specific schema lineage model and downstream evaluation
+    version: "2612.00941v1"
+    published_at: "2026-12-01"
+    url: https://arxiv.org/abs/2612.00941
+    related_urls:
+      - https://github.com/YIWEI-CHEN/lineage-lm
+    repository_verified: false
+    first_seen: "2026-12-19"
+    last_seen: "2026-12-19"
+    report: weekly/2026/2026-12-19.md
+  - id: anthropics-claude-code-mcp-skills-events
+    project: Claude Code
+    change: MCP Skills GA and opt-in MCP events beta
+    version: "v2.1.353; v2.1.349"
+    published_at: "2026-12-18"
+    url: https://github.com/anthropics/claude-code/releases/tag/v2.1.353
+    related_urls:
+      - https://github.com/anthropics/claude-code/releases/tag/v2.1.349
+      - https://github.com/anthropics/claude-code/releases/tag/v2.1.345
+      - https://code.claude.com/docs/en/mcp
+    first_seen: "2026-12-19"
+    last_seen: "2026-12-19"
+    report: weekly/2026/2026-12-19.md
+  - id: databricks-bundles-immutable-deployments
+    project: Databricks Declarative Automation Bundles
+    change: Immutable deployment snapshots public preview
+    version: "public-preview-2026-12-16"
+    published_at: "2026-12-16"
+    url: https://docs.databricks.com/aws/en/dev-tools/bundles/reference
+    related_urls:
+      - https://docs.databricks.com/aws/en/release-notes/product/2026/december
+    first_seen: "2026-12-19"
+    last_seen: "2026-12-19"
+    report: weekly/2026/2026-12-19.md
