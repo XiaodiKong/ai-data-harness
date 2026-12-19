@@ -1,5 +1,10 @@
-schema_version: 1
+schema_version: 2
 updated_at: "2026-12-19"
+# 以已核验周报的运行起始分钟作为首次补扫的保守边界。后续只按完整检索的实际截止时间推进。
+coverage:
+  last_complete_report: weekly/2026/2026-12-19.md
+  through: "2026-12-19T07:28:00+08:00"
+  basis: report_start_minute
 sources:
   - id: databricks-unity-ontology-mcp
     project: Databricks Unity Ontology
@@ -61,6 +66,9 @@ sources:
       - https://github.com/anthropics/claude-code/releases/tag/v2.1.349
       - https://github.com/anthropics/claude-code/releases/tag/v2.1.345
       - https://code.claude.com/docs/en/mcp
+      - https://code.claude.com/docs/en/features-overview
+      - https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.353
+      - https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.349
     first_seen: "2026-12-19"
     last_seen: "2026-12-19"
     report: weekly/2026/2026-12-19.md
@@ -75,3 +83,142 @@ sources:
     first_seen: "2026-12-19"
     last_seen: "2026-12-19"
     report: weekly/2026/2026-12-19.md
+  # 迁入的 9 项历史记录只用于去重和后续跟踪。保留原版本描述与链接，未在仓库内虚构历史周报。
+  # source_links_checked 表示迁移时打开了原始链接。历史摘记沿用原索引，不代表复现实验或确认生产效果。
+  - id: uber-swe-benchmark
+    project: "Uber SWE Benchmark"
+    origin: legacy_index
+    legacy_id: "W01-01"
+    legacy_version_note: "2026-12-16"
+    version: "2026-12-16"
+    published_at: "2026-12-16"
+    date_kind: article
+    change: "基于内部已合并PR，固定基线、沙箱、隐藏测试；按任务评成本与质量"
+    url: https://www.uber.com/ph/en/blog/uber-swe-benchmark/
+    verification: source_links_checked
+    first_seen: "2026-12-19"
+    last_seen: "2026-12-19"
+    report: null
+  - id: palantir-workflow-lineage
+    project: "Palantir Workflow Lineage"
+    origin: legacy_index
+    legacy_id: "W01-02a"
+    legacy_version_note: "2026-12-17"
+    version: "2026-12-17"
+    published_at: "2026-12-17"
+    date_kind: announcement
+    change: "数据集、流数据、受限视图加入业务工作流图，支持分支及代码定位"
+    url: https://www.palantir.com/docs/foundry/announcements/index.html
+    related_urls:
+      - https://www.palantir.com/docs/foundry/announcements/2026-12/
+    verification: source_links_checked
+    first_seen: "2026-12-19"
+    last_seen: "2026-12-19"
+    report: null
+  - id: palantir-agent-sdk-manager-ontology-mcp
+    project: "Palantir Agent SDK/Manager、用户级MCP"
+    origin: legacy_index
+    legacy_id: "W01-02b"
+    legacy_version_note: "2026-12-15、12-03"
+    version: "2026-12-15 / 2026-12-03"
+    published_at: "2026-12-15"
+    date_kind: announcement
+    change: "Agent版本化、持续会话、人审、Ontology操作；用户权限与OAuth scope交集"
+    url: https://www.palantir.com/docs/foundry/announcements
+    related_urls:
+      - https://www.palantir.com/docs/foundry/announcements/2026-12/
+    verification: source_links_checked
+    first_seen: "2026-12-19"
+    last_seen: "2026-12-19"
+    report: null
+  - id: openlineage-facet-compatibility
+    project: "OpenLineage"
+    origin: legacy_index
+    legacy_id: "W01-02c"
+    legacy_version_note: "1.56.0；官方文档12-10、GitHub发布12-14"
+    version: "1.56.0"
+    published_at: "2026-12-14"
+    date_kind: github_release
+    change: "新旧lineage facet可选兼容转换、Prefect集成、dbt源码位置"
+    url: https://github.com/OpenLineage/OpenLineage/releases/tag/1.56.0
+    related_urls:
+      - https://openlineage.io/docs/releases/1_56_0/
+    verification: source_links_checked
+    first_seen: "2026-12-19"
+    last_seen: "2026-12-19"
+    report: null
+  - id: openai-agents-python-temporal
+    project: "OpenAI Agents SDK Python"
+    origin: legacy_index
+    legacy_id: "W01-03a"
+    legacy_version_note: "v1.0.0-alpha.7 2026-12-14"
+    version: "v1.0.0-alpha.7"
+    published_at: "2026-12-14"
+    date_kind: github_release
+    change: "实验性Temporal适配器增加并行children、specialists、工具目录"
+    url: https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7
+    verification: source_links_checked
+    first_seen: "2026-12-19"
+    last_seen: "2026-12-19"
+    report: null
+  - id: langgraph-checkpoint
+    project: "LangGraph checkpoint"
+    origin: legacy_index
+    legacy_id: "W01-03b"
+    legacy_version_note: "4.4.0 12-14; 4.4.1 12-16"
+    version: "4.4.0 / 4.4.1"
+    published_at: "2026-12-16"
+    date_kind: github_release
+    change: "新增transcript存储接口、conformance包；Python 3.10支持移除"
+    url: https://github.com/langchain-ai/langgraph/releases
+    related_urls:
+      - https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0
+      - https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1
+    verification: source_links_checked
+    first_seen: "2026-12-19"
+    last_seen: "2026-12-19"
+    report: null
+  - id: snowflake-cortex-pipeline-repair
+    project: "Snowflake Cortex Agents 自主管道修复"
+    origin: legacy_index
+    legacy_id: "W01-04"
+    legacy_version_note: "参考教程2026-12-15更新"
+    version: "2026-12-15"
+    source_updated_at: "2026-12-15"
+    date_kind: tutorial_update
+    change: "按告警隔离修复、测试、报告和人工决定；非官方支持产品的参考代码"
+    url: https://www.snowflake.com/en/developers/blog/autonomous-pipeline-repair-agents/
+    related_urls:
+      - https://github.com/sfc-gh-thoad/autonomous-pipeline-repair-agents
+    verification: source_links_checked
+    first_seen: "2026-12-19"
+    last_seen: "2026-12-19"
+    report: null
+  - id: snowflake-coco-bots
+    project: "Snowflake CoCo Bots"
+    origin: legacy_index
+    legacy_id: "W01-04b"
+    legacy_version_note: "2026-12-01"
+    version: "2026-12-01"
+    published_at: "2026-12-01"
+    date_kind: article
+    change: "后台主动监控和PR修复；私测，作为背景非生产效果"
+    url: https://www.snowflake.com/en/blog/introducing-snowflake-coco-bots/
+    verification: source_links_checked
+    first_seen: "2026-12-19"
+    last_seen: "2026-12-19"
+    report: null
+  - id: arxiv-2612-23301
+    project: "Entity Resolution in Ontology-Based Data Access"
+    origin: legacy_index
+    legacy_id: "W01-05"
+    legacy_version_note: "arXiv:2612.23301；提交2026-12-14"
+    version: "2612.23301v1"
+    published_at: "2026-12-14"
+    date_kind: arxiv_submission
+    change: "带相似匹配映射的OBDA；保留冲突值；无环限制下递归SQL查询时实体归并"
+    url: https://arxiv.org/abs/2612.23301
+    verification: source_links_checked
+    first_seen: "2026-12-19"
+    last_seen: "2026-12-19"
+    report: null

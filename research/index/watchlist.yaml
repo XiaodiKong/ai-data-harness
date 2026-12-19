@@ -1,0 +1,109 @@
+schema_version: 1
+updated_at: "2026-12-19"
+timezone: Asia/Shanghai
+# 由同一个周报任务检查。跟踪频率不表示实施紧迫性。P2 在常规调研遇到相关信号时才复核。
+cadence:
+  P0: every_issue
+  P1: once_per_calendar_month
+  P2: on_signal
+# source_id 关联 sources.yaml 的基线与历次增量。monitor_url 是查找变化的入口，还要核对作者的版本页或原文。
+# last_checked 仅记录完成观察检查的日期。null 表示刚建档，月度检查用 tracking_since 作为首次起算日。
+items:
+  - source_id: databricks-unity-ontology-mcp
+    topic: "语义与权限"
+    priority: P0
+    monitor_url: https://docs.databricks.com/aws/en/release-notes/product
+    revisit_when: "语义对象、知识回写或外部来源权限传递有实质变化，或出现大规模验证"
+    tracking_since: "2026-12-19"
+    last_checked: null
+  - source_id: temporal-microsoft-agent-framework
+    topic: "持久化执行"
+    priority: P0
+    monitor_url: https://docs.temporal.io/develop/python/integrations/microsoft-agent-framework
+    revisit_when: "集成转为 GA，或恢复、人工协同、MCP 兼容与幂等机制改变"
+    tracking_since: "2026-12-19"
+    last_checked: null
+  - source_id: anthropics-claude-code-mcp-skills-events
+    topic: "跨客户端 Skill 分发"
+    priority: P0
+    monitor_url: https://github.com/anthropics/claude-code/releases
+    revisit_when: "新增无头或 SDK 支持，事件可恢复，权限、版本与分发约束有实质变化"
+    tracking_since: "2026-12-19"
+    last_checked: null
+  - source_id: uber-swe-benchmark
+    topic: "研发评测"
+    priority: P0
+    monitor_url: https://www.uber.com/ph/en/blog/uber-swe-benchmark/
+    revisit_when: "公开工具、方法、数据工程专项评测或实质架构变化"
+    tracking_since: "2026-12-19"
+    last_checked: null
+  - source_id: palantir-workflow-lineage
+    topic: "工作流血缘"
+    priority: P0
+    monitor_url: https://www.palantir.com/docs/foundry/announcements/index.html
+    revisit_when: "字段级、运行证据、影响分析/API的新能力"
+    tracking_since: "2026-12-19"
+    last_checked: null
+  - source_id: openlineage-facet-compatibility
+    topic: "运行血缘"
+    priority: P0
+    monitor_url: https://github.com/OpenLineage/OpenLineage/releases
+    revisit_when: "新血缘协议、方言/引擎支持或迁移实质变化"
+    tracking_since: "2026-12-19"
+    last_checked: null
+  - source_id: arxiv-2612-00941
+    topic: "字段血缘"
+    priority: P1
+    monitor_url: https://github.com/YIWEI-CHEN/lineage-lm
+    revisit_when: "发布模型权重、评测实现、独立测试结果或真实生产应用证据"
+    tracking_since: "2026-12-19"
+    last_checked: null
+  - source_id: databricks-bundles-immutable-deployments
+    topic: "发布一致性"
+    priority: P1
+    monitor_url: https://docs.databricks.com/aws/en/release-notes/product
+    revisit_when: "不可变部署转为 GA，或快照约束、规模上限和回滚语义有实质变化"
+    tracking_since: "2026-12-19"
+    last_checked: null
+  - source_id: palantir-agent-sdk-manager-ontology-mcp
+    topic: "Agent 管理与权限"
+    priority: P1
+    monitor_url: https://www.palantir.com/docs/foundry/announcements
+    revisit_when: "可验证的运行恢复、权限隔离、部署或外部生态新机制"
+    tracking_since: "2026-12-19"
+    last_checked: null
+  - source_id: openai-agents-python-temporal
+    topic: "多 Agent 编排"
+    priority: P1
+    monitor_url: https://github.com/openai/openai-agents-python/releases
+    revisit_when: "稳定版、适配器GA、恢复/权限/预算契约变化"
+    tracking_since: "2026-12-19"
+    last_checked: null
+  - source_id: langgraph-checkpoint
+    topic: "执行状态与恢复"
+    priority: P1
+    monitor_url: https://github.com/langchain-ai/langgraph/releases
+    revisit_when: "跨后端兼容、恢复正确性、重要性能/隔离修复"
+    tracking_since: "2026-12-19"
+    last_checked: null
+  - source_id: snowflake-cortex-pipeline-repair
+    topic: "数据管道修复"
+    priority: P1
+    monitor_url: https://github.com/sfc-gh-thoad/autonomous-pipeline-repair-agents
+    revisit_when: "实际规模验证、可靠性数据、权限/发布端到端接口"
+    tracking_since: "2026-12-19"
+    last_checked: null
+  - source_id: snowflake-coco-bots
+    topic: "异步研发"
+    priority: P2
+    monitor_url: https://www.snowflake.com/en/blog/
+    revisit_when: "公测/GA、可核验的实际效果"
+    tracking_since: "2026-12-19"
+    last_checked: null
+  - source_id: arxiv-2612-23301
+    topic: "语义实体归并"
+    priority: P2
+    monitor_url: https://arxiv.org/abs/2612.23301
+    revisit_when: "代码、实测、规模或适用条件实质扩展"
+    tracking_since: "2026-12-19"
+    last_checked: null
