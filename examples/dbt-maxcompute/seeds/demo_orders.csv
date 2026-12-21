@@ -1,0 +1,6 @@
+order_id,user_id,amount_cents,order_status
+o01,u01,1200,paid
+o02,u01,800,SUCCESS
+o03,u01,9999,refunded
+o04,u02,4500,COMPLETED
+o05,u03,900,pending

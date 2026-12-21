@@ -1,0 +1,33 @@
+version: 2
+models:
+  - name: stg_test
+    description: 独立连接冒烟模型
+    columns:
+      - name: id
+        data_tests: [not_null, unique]
+  - name: stg_users
+    columns:
+      - name: user_id
+        data_tests: [not_null, unique]
+  - name: stg_orders
+    columns:
+      - name: order_id
+        data_tests: [not_null, unique]
+      - name: amount_cents
+        data_tests: [not_null]
+  - name: stg_risk_events
+    columns:
+      - name: event_id
+        data_tests: [not_null, unique]
+  - name: user_risk_summary
+    description: 每个合成用户一行，分别汇总支付成功订单与事件
+    columns:
+      - name: user_id
+        data_tests: [not_null, unique]
+  - name: risk_user_scorecard
+    description: 测试用派生值，不用于真实业务决策
+    columns:
+      - name: user_id
+        data_tests: [not_null, unique]
+      - name: demo_score
+        data_tests: [not_null]

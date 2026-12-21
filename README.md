@@ -14,6 +14,7 @@
 
 ## 仓库内容
 
+- [dbt 与 MaxCompute 示例](examples/dbt-maxcompute/README.md) 使用合成数据验证依赖关系、汇总口径和数据测试。
 - `docs/architecture/`：架构方案、平台能力要求与验收设计，阅读顺序见上。
 - [Taskflow Board](plugins/taskflow-board/README.md)：本地四泳道任务面板，提供任务管理、Codex 对话关联和 Git worktree 工作流。
 - `.agents/plugins/marketplace.json`：本地插件目录配置。

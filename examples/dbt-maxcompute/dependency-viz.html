@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>dbt 示例 · 模型依赖</title>
+<style>
+body{background:#f4f6f8;color:#152b38;font:16px/1.6 system-ui;margin:4vw}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px}
+article{background:white;border:1px solid #d7e0e4;border-radius:12px;padding:18px;margin-block:12px}
+article:target{outline:3px solid #077164;background:#e5f9f1}
+small,h3{color:#486271}h2{font:600 16px/1.4 monospace;overflow-wrap:anywhere;margin:6px 0 14px}
+a{display:block;color:#00685c;overflow-wrap:anywhere}a:before{content:"↖ "}
+</style>
+<h1>模型依赖 · 合成示例</h1>
+<p>按依赖深度排列。点击模型下方的链接可定位直接上游。独立冒烟模型 stg_test 无需输入表。</p>
+<main><section><h3>第 1 层</h3><article id="model.harness_demo.stg_test"><small>模型</small><h2>stg_test</h2>无上游依赖</article><article id="seed.harness_demo.demo_events"><small>种子表</small><h2>demo_events</h2>无上游依赖</article><article id="seed.harness_demo.demo_orders"><small>种子表</small><h2>demo_orders</h2>无上游依赖</article><article id="seed.harness_demo.demo_users"><small>种子表</small><h2>demo_users</h2>无上游依赖</article></section>
+<section><h3>第 2 层</h3><article id="model.harness_demo.stg_orders"><small>模型</small><h2>stg_orders</h2><a href="#seed.harness_demo.demo_orders">demo_orders</a></article><article id="model.harness_demo.stg_risk_events"><small>模型</small><h2>stg_risk_events</h2><a href="#seed.harness_demo.demo_events">demo_events</a></article><article id="model.harness_demo.stg_users"><small>模型</small><h2>stg_users</h2><a href="#seed.harness_demo.demo_users">demo_users</a></article></section>
+<section><h3>第 3 层</h3><article id="model.harness_demo.user_risk_summary"><small>模型</small><h2>user_risk_summary</h2><a href="#model.harness_demo.stg_orders">stg_orders</a><a href="#model.harness_demo.stg_risk_events">stg_risk_events</a><a href="#model.harness_demo.stg_users">stg_users</a></article></section>
+<section><h3>第 4 层</h3><article id="model.harness_demo.risk_user_scorecard"><small>模型</small><h2>risk_user_scorecard</h2><a href="#model.harness_demo.user_risk_summary">user_risk_summary</a></article></section></main></html>

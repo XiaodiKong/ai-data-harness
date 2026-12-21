@@ -1,0 +1,6 @@
+profiles/*.yml
+profiles/.user.yml
+target/
+logs/
+dbt_packages/
+*.duckdb*

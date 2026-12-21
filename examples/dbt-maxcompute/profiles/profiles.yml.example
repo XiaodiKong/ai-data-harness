@@ -1,0 +1,16 @@
+harness_demo:
+  target: offline
+  outputs:
+    offline:
+      type: duckdb
+      path: ':memory:'
+      threads: 1
+    sandbox:
+      type: maxcompute
+      project: "{{ env_var('DEMO_PROJECT', 'offline_demo') }}"
+      schema: "{{ env_var('DEMO_SCHEMA', 'default') }}"
+      endpoint: "{{ env_var('DEMO_ENDPOINT', 'https://example.invalid/api') }}"
+      auth_type: access_key
+      access_key_id: "{{ env_var('DBT_ENV_SECRET_DEMO_ID', 'unused') }}"
+      access_key_secret: "{{ env_var('DBT_ENV_SECRET_DEMO_SECRET', 'unused') }}"
+      threads: 1

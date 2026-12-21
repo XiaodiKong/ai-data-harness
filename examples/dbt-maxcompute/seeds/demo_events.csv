@@ -1,0 +1,6 @@
+event_id,user_id,event_level
+e01,u01,low
+e02,u01,HIGH
+e03,u02,critical
+e04,u02,H
+e05,u03,medium
