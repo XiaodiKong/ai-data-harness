@@ -4,6 +4,7 @@
 
 | 日期（北京时间） | 周报 | 重点 |
 |---|---|---|
+| 2026-12-25 | [第 52 周](weekly/2026/2026-12-25.md) | 运行血缘、执行隔离、A2A、发布门禁、代码语义解释 |
 | 2026-12-19 | [第 51 周](weekly/2026/2026-12-19.md) | Unity Ontology MCP、Temporal Agent Framework、Lineage-LM、Claude Code MCP Skills、不可变部署 |
 
 来源去重记录：[index/sources.yaml](index/sources.yaml)。

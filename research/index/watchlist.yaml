@@ -1,5 +1,5 @@
 schema_version: 1
-updated_at: "2026-12-19"
+updated_at: "2026-12-25"
 timezone: Asia/Shanghai
 # 由同一个周报任务检查。跟踪频率不表示实施紧迫性。P2 在常规调研遇到相关信号时才复核。
 cadence:
@@ -15,42 +15,42 @@ items:
     monitor_url: https://docs.databricks.com/aws/en/release-notes/product
     revisit_when: "语义对象、知识回写或外部来源权限传递有实质变化，或出现大规模验证"
     tracking_since: "2026-12-19"
-    last_checked: null
+    last_checked: "2026-12-25"
   - source_id: temporal-microsoft-agent-framework
     topic: "持久化执行"
     priority: P0
     monitor_url: https://docs.temporal.io/develop/python/integrations/microsoft-agent-framework
     revisit_when: "集成转为 GA，或恢复、人工协同、MCP 兼容与幂等机制改变"
     tracking_since: "2026-12-19"
-    last_checked: null
+    last_checked: "2026-12-25"
   - source_id: anthropics-claude-code-mcp-skills-events
     topic: "跨客户端 Skill 分发"
     priority: P0
     monitor_url: https://github.com/anthropics/claude-code/releases
     revisit_when: "新增无头或 SDK 支持，事件可恢复，权限、版本与分发约束有实质变化"
     tracking_since: "2026-12-19"
-    last_checked: null
+    last_checked: "2026-12-25"
   - source_id: uber-swe-benchmark
     topic: "研发评测"
     priority: P0
     monitor_url: https://www.uber.com/ph/en/blog/uber-swe-benchmark/
     revisit_when: "公开工具、方法、数据工程专项评测或实质架构变化"
     tracking_since: "2026-12-19"
-    last_checked: null
+    last_checked: "2026-12-25"
   - source_id: palantir-workflow-lineage
     topic: "工作流血缘"
     priority: P0
     monitor_url: https://www.palantir.com/docs/foundry/announcements/index.html
     revisit_when: "字段级、运行证据、影响分析/API的新能力"
     tracking_since: "2026-12-19"
-    last_checked: null
+    last_checked: "2026-12-25"
   - source_id: openlineage-facet-compatibility
     topic: "运行血缘"
     priority: P0
     monitor_url: https://github.com/OpenLineage/OpenLineage/releases
     revisit_when: "新血缘协议、方言/引擎支持或迁移实质变化"
     tracking_since: "2026-12-19"
-    last_checked: null
+    last_checked: "2026-12-25"
   - source_id: arxiv-2612-00941
     topic: "字段血缘"
     priority: P1
@@ -78,7 +78,7 @@ items:
     monitor_url: https://github.com/openai/openai-agents-python/releases
     revisit_when: "稳定版、适配器GA、恢复/权限/预算契约变化"
     tracking_since: "2026-12-19"
-    last_checked: null
+    last_checked: "2026-12-25"
   - source_id: langgraph-checkpoint
     topic: "执行状态与恢复"
     priority: P1
@@ -107,3 +107,38 @@ items:
     revisit_when: "代码、实测、规模或适用条件实质扩展"
     tracking_since: "2026-12-19"
     last_checked: null
+  - source_id: aws-glue-catalog-runtime-lineage
+    topic: "运行血缘与业务影响"
+    priority: P0
+    monitor_url: https://docs.aws.amazon.com/glue/latest/dg/catalog-lineage-what-is.html
+    revisit_when: "字段覆盖、事件一致性、跨区域与规模证据或公开独立测试"
+    tracking_since: "2026-12-25"
+    last_checked: "2026-12-25"
+  - source_id: openai-agents-python-classic-a2a
+    topic: "跨Agent执行协议"
+    priority: P1
+    monitor_url: https://github.com/openai/openai-agents-python/releases
+    revisit_when: "A2A任务恢复、授权、取消契约或可验证互操作性"
+    tracking_since: "2026-12-25"
+    last_checked: "2026-12-25"
+  - source_id: arxiv-2612-28639
+    topic: "研发代码解释与知识提案"
+    priority: P1
+    monitor_url: https://github.com/wbsg-uni-mannheim/MaDI-Lens
+    revisit_when: "SQL领域扩展、独立标注验证、成本优化或新评测"
+    tracking_since: "2026-12-25"
+    last_checked: "2026-12-25"
+  - source_id: anthropics-claude-code-structured-worktree-reliability
+    topic: "研发执行隔离与门禁"
+    priority: P0
+    monitor_url: https://github.com/anthropics/claude-code/releases
+    revisit_when: "结构化输出、恢复隔离、工作区安全或无头执行实质变化"
+    tracking_since: "2026-12-25"
+    last_checked: "2026-12-25"
+  - source_id: databricks-mlflow-deployment-jobs
+    topic: "版本事件触发与发布门禁"
+    priority: P1
+    monitor_url: https://docs.databricks.com/aws/en/release-notes/product
+    revisit_when: "审批机制稳定化、权限边界、回滚与可核验生产证据"
+    tracking_since: "2026-12-25"
+    last_checked: "2026-12-25"

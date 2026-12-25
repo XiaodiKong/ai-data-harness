@@ -1,10 +1,10 @@
 schema_version: 2
-updated_at: "2026-12-19"
+updated_at: "2026-12-25"
 # 以已核验周报的运行起始分钟作为首次补扫的保守边界。后续只按完整检索的实际截止时间推进。
 coverage:
-  last_complete_report: weekly/2026/2026-12-19.md
-  through: "2026-12-19T07:28:00+08:00"
-  basis: report_start_minute
+  last_complete_report: weekly/2026/2026-12-25.md
+  through: "2026-12-25T08:35:35+08:00"
+  basis: search_cutoff
 sources:
   - id: databricks-unity-ontology-mcp
     project: Databricks Unity Ontology
@@ -222,3 +222,73 @@ sources:
     first_seen: "2026-12-19"
     last_seen: "2026-12-19"
     report: null
+  - id: "aws-glue-catalog-runtime-lineage"
+    project: "AWS Glue Data Catalog Lineage"
+    version: "Glue 6.1 / 2026-12-23 walkthrough"
+    published_at: "2026-12-23"
+    date_kind: "technical_blog"
+    url: "https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context/"
+    related_urls:
+      - "https://docs.aws.amazon.com/glue/latest/dg/catalog-lineage-what-is.html"
+      - "https://docs.aws.amazon.com/glue/latest/dg/doc-history.html"
+    change: "OpenLineage运行事件、跨服务资产标识、字段血缘及可查询事件表；新增公开端到端教程，底层Glue 6.1早于教程"
+    first_seen: "2026-12-25"
+    last_seen: "2026-12-25"
+    report: weekly/2026/2026-12-25.md
+  - id: "openai-agents-python-classic-a2a"
+    project: "OpenAI Agents SDK Python 0.x A2A"
+    version: "v0.29.0 / v0.30.0"
+    published_at: "2026-12-24"
+    date_kind: "github_release"
+    published_at_utc: "2026-12-24T08:30:07Z"
+    published_at_beijing: "2026-12-24T16:30:07+08:00"
+    url: "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0"
+    related_urls:
+      - "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0"
+      - "https://api.github.com/repos/openai/openai-agents-python/releases/tags/v0.29.0"
+      - "https://api.github.com/repos/openai/openai-agents-python/releases/tags/v0.30.0"
+    change: "0.x可选A2A执行器、协作取消及恢复和MCP安全修复；与1.x Alpha Temporal适配器分开"
+    first_seen: "2026-12-25"
+    last_seen: "2026-12-25"
+    report: weekly/2026/2026-12-25.md
+  - id: "arxiv-2612-28639"
+    project: "MaDI-Lens"
+    version: "2612.28639v1"
+    published_at: "2026-12-17"
+    date_kind: "arxiv_submission"
+    published_at_utc: "2026-12-17T13:18:49Z"
+    published_at_beijing: "2026-12-17T21:18:49+08:00"
+    url: "https://arxiv.org/abs/2612.28639"
+    related_urls:
+      - "https://arxiv.org/html/2612.28639v1"
+      - "https://github.com/wbsg-uni-mannheim/MaDI-Lens"
+    change: "基于代码与工具轨迹进行功能单元分类、保留被放弃的实现尝试；公开评测材料"
+    first_seen: "2026-12-25"
+    last_seen: "2026-12-25"
+    report: weekly/2026/2026-12-25.md
+  - id: "anthropics-claude-code-structured-worktree-reliability"
+    project: "Claude Code structured output / worktree"
+    version: "v2.1.354"
+    published_at: "2026-12-21"
+    date_kind: "github_release"
+    published_at_utc: "2026-12-21T19:35:06Z"
+    published_at_beijing: "2026-12-22T03:35:06+08:00"
+    url: "https://github.com/anthropics/claude-code/releases/tag/v2.1.354"
+    related_urls:
+      - "https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.354"
+    change: "修复无头Schema假成功、后台子Agent恢复后越出worktree及提前退出；并非MCP Skills无头支持"
+    first_seen: "2026-12-25"
+    last_seen: "2026-12-25"
+    report: weekly/2026/2026-12-25.md
+  - id: "databricks-mlflow-deployment-jobs"
+    project: "Databricks MLflow 3 deployment jobs"
+    version: "GA-2026-12-18"
+    published_at: "2026-12-18"
+    date_kind: "official_release_calendar"
+    url: "https://docs.databricks.com/aws/en/mlflow/deployment-job"
+    related_urls:
+      - "https://docs.databricks.com/aws/en/release-notes/product/2026/december"
+    change: "新模型版本触发评价、审批、部署工作流GA；内置审批仍experimental且有身份继承风险"
+    first_seen: "2026-12-25"
+    last_seen: "2026-12-25"
+    report: weekly/2026/2026-12-25.md
