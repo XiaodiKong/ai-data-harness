@@ -11,6 +11,7 @@
 1. [技术方案 v1.1：云端数字人集成架构与落地路线](docs/architecture/AI-Data-Harness-Technical-Design-v1.1.md)：当前架构基线，说明职责分配、专业能力交付、阶段路线及对 v1.0 的调整。
 2. [云端数字人平台能力要求与验收 v1.0](docs/architecture/Cloud-Digital-Human-Platform-Requirements-v1.0.md)：用于云端团队能力盘点、CLI 契约对齐及跨天与故障验收。
 3. [技术设计 v1.0](docs/architecture/AI-Data-Harness-Technical-Design-v1.0.md)：保留语义、影响分析、研发验证和生产操作的详细参考；架构归属与实施路线按 v1.1 更新。
+4. [数据研发上下文与语义平台集成方案 v0.1](docs/architecture/数据研发上下文与语义平台集成方案.md)（待评审），说明四个只读工具、上下文回执、失效恢复与联合验收。
 
 ## 仓库内容
 
